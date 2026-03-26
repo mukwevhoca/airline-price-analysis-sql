@@ -1,30 +1,26 @@
 📌 Overview
 
-This project focuses on analyzing airline ticket pricing data to uncover trends, patterns, and key factors influencing price fluctuations. The goal is to simulate a real-world data engineering + analytics workflow using SQL-based tools.
+This project simulates a real-world data engineering pipeline by transforming raw airline pricing data into a structured star schema and generating business insights on pricing trends, airline competitiveness, and route optimization. The goal is to simulate a real-world data engineering + analytics workflow using SQL-based tools.
 
 ⚙️ Tools & Technologies
 
 SQL Server Management Studio (SSMS)
 
-Databricks
-
 SQL
 
-Data Visualization Dashboards
+Data Modelling
 
-GitHub
 
 🔍 Project Workflow
 
-Data Loading (SSMS / Databricks)
+Data Loading (SSMS)
 
 Data Cleaning & Transformation (SQL)
 
-Data Modeling (structured tables for analysis)
+Data Modeling (Star Schema)
 
 Exploratory Data Analysis (EDA)
 
-Dashboard Creation
 
 
 📊 Key Analysis Performed
